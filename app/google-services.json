@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3300732926",
+    "project_id": "qwiz-23a1c",
+    "storage_bucket": "qwiz-23a1c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3300732926:android:b613dfd738776835ae1aaf",
+        "android_client_info": {
+          "package_name": "com.example.qwiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJ4sSzz2FM1dPqM1yTvHalv49qcWzUWGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

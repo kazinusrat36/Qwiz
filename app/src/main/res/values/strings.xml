@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Qwiz</string>
+    <string name="quiz_photo">quiz photo</string>
+    <string name="all_items">All items</string>
+    <string name="play_this_quiz_to_become_a_trivia_wiz">Play this quiz to become a trivia wiz!</string>
+    <string name="qwiz">Qwiz</string>
+</resources>
